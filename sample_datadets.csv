@@ -1,0 +1,6 @@
+id,item_date,quantity tons,customer,country,status,item type,application,thickness,width,material_ref,product_ref,delivery date,selling_price
+1,2023-01-01,50,CustomerA,USA,WON,Type1,Application1,0.5,100,12345,67890,2023-02-01,500
+2,2023-01-02,30,CustomerB,Canada,LOST,Type2,Application2,0.8,120,00000,12345,2023-02-02,400
+3,2023-01-03,40,CustomerC,UK,WON,Type3,Application3,1.0,150,23456,67890,2023-02-03,600
+4,2023-01-04,25,CustomerD,Germany,WON,Type1,Application1,0.3,110,34567,12345,2023-02-04,350
+5,2023-01-05,60,CustomerE,USA,LOST,Type2,Application2,0.7,130,00000,67890,2023-02-05,450
